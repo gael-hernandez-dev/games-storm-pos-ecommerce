@@ -84,8 +84,8 @@ Antes de ejecutar el proyecto, asegúrate de contar con:
 
 ### 1. Clonar el repositorio
 ```bash
-git clone [https://github.com/gael-hernandez-dev/games-storm.git](https://github.com/gael-hernandez-dev/games-storm.git)
-cd games-storm
+git clone https://github.com/gael-hernandez-dev/games-storm-pos-ecommerce.git
+cd games-storm-pos-ecommerce
 ```
 
 ### 2. Importar la base de datos (MySQL)
